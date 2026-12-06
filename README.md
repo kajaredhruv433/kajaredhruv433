@@ -1,6 +1,4 @@
-import pypandoc
-
-md = r"""# Hi, I'm Dhruv Kajare 👋
+# Hi, I'm Dhruv Kajare 👋
 
 ### Software Engineer | AI Engineer | Agentic Systems | Backend Engineering
 
@@ -220,8 +218,3 @@ University of Mumbai
 ---
 
 *Building systems. Engineering solutions. Exploring intelligent software.*
-"""
-
-output_path = "/mnt/data/Dhruv_Kajare_Profile_Updated.md"
-pypandoc.convert_text(md, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
-print(f"Created: {output_path}")
