@@ -1,4 +1,6 @@
-# Hi, I'm Dhruv Kajare 👋
+import pypandoc
+
+md = r"""# Hi, I'm Dhruv Kajare 👋
 
 ### Software Engineer | AI Engineer | Agentic Systems | Backend Engineering
 
@@ -10,7 +12,20 @@ I enjoy taking complex problems and engineering systems that go beyond prototype
 
 ---
 
-### What I Build
+## Professional Experience
+
+### AI Architecture Intern — PGAGI
+**November 2026 – Present**
+
+- Research and architect backend systems, AI pipelines, and end-to-end data flows for real-world client projects.
+- Translate problem statements and requirements into scalable technical architectures and implementation blueprints.
+- Evaluate and select LLMs, orchestration strategies, databases, cloud services, and third-party integrations based on project requirements.
+- Design backend execution workflows involving APIs, data ingestion, context routing, service integrations, and client environments.
+- Focus on system architecture, integration design, reliability, latency, and token efficiency.
+
+---
+
+## What I Build
 
 - **Intelligent Systems:** Agentic AI workflows, LLM applications, multi-agent architectures, AI automation and decision systems.
 - **Software Engineering:** Backend services, API design, system architecture, integrations, databases, application logic and engineering workflows.
@@ -96,7 +111,7 @@ ChequeTrak combines specialized object detection, multiple OCR engines, image pr
 - **Confidence-Aware Processing:** Integrates recognition confidence and fallback workflows to improve processing reliability.
 - **Structured Output:** Converts processed cheque information into structured data through a Streamlit-based interface.
 
-<escape>**Model Performance:**</escape> Achieved approximately **0.960 mAP@0.5** across the eight cheque-field detection models.
+**Model Performance:** Achieved approximately **0.960 mAP@0.5** across the eight cheque-field detection models.
 
 **Engineering focus:** Computer vision, model specialization, OCR orchestration, fallback pipelines, image processing, validation logic and structured data extraction.
 
@@ -205,3 +220,8 @@ University of Mumbai
 ---
 
 *Building systems. Engineering solutions. Exploring intelligent software.*
+"""
+
+output_path = "/mnt/data/Dhruv_Kajare_Profile_Updated.md"
+pypandoc.convert_text(md, "md", format="md", outputfile=output_path, extra_args=["--standalone"])
+print(f"Created: {output_path}")
